@@ -1,0 +1,10 @@
+[metadata]
+title = "SKibidi toilet"
+author = "Tu Nombre"
+description = "Descripción de mi juego para 3DS"
+version = "1.0.0"
+
+[build]
+source = "."         # Donde están tus archivos .lua
+output = "build"    # Donde se guardará el resultado
+targets = ["3ds"]    # Plataforma de destino
